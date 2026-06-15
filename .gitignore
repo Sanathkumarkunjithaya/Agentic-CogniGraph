@@ -1,0 +1,47 @@
+# Environment variables (NEVER commit these)
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Uploads (user data)
+uploads/
+knowledge-base-backend/uploads/
+
+# React build output
+knowledge-base-ui/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+logs/
+
+# SQLite
+*.db
+*.sqlite
+
+# Legacy / deprecated files
+knowledge-base-query-engine/app.py
+knowledge-base-processor/processor.py
+architecture_design.md
