@@ -1,0 +1,14 @@
+celery
+redis
+langchain-groq
+langchain-huggingface
+langchain-community
+langchain-text-splitters
+langchain-neo4j
+langchain-core
+langchain
+python-dotenv
+pypdf
+docx2txt
+sentence-transformers
+numpy
