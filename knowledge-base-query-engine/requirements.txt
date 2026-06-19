@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain-groq
+langchain-huggingface
+langchain-neo4j
+langchain-core
+langgraph
+python-dotenv
+pydantic
+sentence-transformers
+PyJWT
