@@ -122,7 +122,7 @@ Open **http://localhost:3000** when you see `Compiled successfully!` in the logs
 ### First Use
 
 1. **Register** an account
-2. Go to **Ingest** → drop in a PDF or TXT
+2. Go to **Ingest** → drop in a PDF, TXT, or DOCX document
 3. Wait ~60-90 seconds for the document to be processed (status shows "Done")
 4. Go to **Query** → ask anything about your documents
 5. Go to **Explore** → see your personal Knowledge Graph
