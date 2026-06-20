@@ -1,0 +1,18 @@
+TechNova Inc. - Company Overview
+
+TechNova Inc. is a Silicon Valley-based artificial intelligence startup founded in 2019 by Dr. Sarah Chen and Marcus Williams. The company specializes in enterprise-grade natural language processing solutions. TechNova is headquartered in San Francisco, California, and currently employs over 450 people.
+
+Dr. Sarah Chen serves as the Chief Executive Officer. She previously worked at Google DeepMind and holds a PhD in Computer Science from Stanford University. Marcus Williams is the Chief Technology Officer. He co-founded TechNova after leaving his senior engineering role at OpenAI.
+
+TechNova secured a $120 million Series B funding round in March 2023, led by Sequoia Capital, with participation from Andreessen Horowitz and Tiger Global.
+
+Key Products:
+- LinguaCore: An enterprise NLP platform used by Fortune 500 companies for document analysis.
+- SentinelAI: A real-time fraud detection system built on transformer architecture.
+- DataBridge: An ETL pipeline tool that connects legacy databases to modern AI stacks.
+
+TechNova partners with Microsoft Azure for cloud infrastructure and has a strategic integration agreement with Salesforce for CRM-native AI features.
+
+The engineering team is led by Priya Kapoor, VP of Engineering. She manages four sub-teams: the ML Research team, the Platform team, the Data Infrastructure team, and the DevOps team.
+
+TechNova's primary competitor is Cognition Labs and Anthropic in the enterprise AI market.

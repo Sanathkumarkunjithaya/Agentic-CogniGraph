@@ -1,0 +1,35 @@
+TechNova Inc. - Team Directory & Organizational Structure
+
+Executive Leadership:
+- Dr. Sarah Chen | CEO | Reports to: Board of Directors | Location: San Francisco HQ
+- Marcus Williams | CTO | Reports to: Dr. Sarah Chen | Location: San Francisco HQ
+- Priya Kapoor | VP Engineering | Reports to: Marcus Williams | Location: San Francisco HQ
+- Linda Zhang | CFO | Reports to: Dr. Sarah Chen | Location: New York Office
+- David Osei | VP Sales | Reports to: Dr. Sarah Chen | Location: Austin Office
+
+Engineering Teams (under Priya Kapoor):
+
+1. ML Research Team
+   Lead: Dr. Anika Patel
+   Members: Wei Liu, Fatima Al-Hassan, Carlos Rivera
+   Focus: Model fine-tuning, embedding optimization, LLM evaluation
+
+2. Platform Team
+   Lead: James Okafor
+   Members: Yuki Tanaka, Ravi Subramaniam, Elena Kovacs
+   Focus: LangGraph orchestration, FastAPI services, LinguaCore core engine
+
+3. Data Infrastructure Team
+   Lead: Rohan Mehta
+   Members: Ngozi Eze, Tom Bergström, Mei Lin
+   Focus: Neo4j, Redis, Celery workers, ETL pipelines (DataBridge)
+
+4. DevOps Team
+   Lead: Aleksei Petrov
+   Members: Fatou Diallo, Hiroshi Nakamura
+   Focus: Docker, Kubernetes on Azure AKS, CI/CD with GitHub Actions
+
+Notable Cross-Team Projects:
+- James Okafor and Dr. Anika Patel co-lead Project Atlas integration.
+- Rohan Mehta collaborates with Aleksei Petrov on the AKS deployment strategy.
+- Wei Liu works with the Microsoft Azure AI team as an external liaison.

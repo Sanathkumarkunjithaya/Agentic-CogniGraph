@@ -1,0 +1,25 @@
+TechNova Inc. - Project Atlas: Internal Technical Roadmap (Q1-Q2 2024)
+
+Project Atlas is TechNova's most ambitious internal initiative, aiming to build a unified AI reasoning layer across all products by Q3 2024.
+
+Project Lead: Marcus Williams (CTO)
+Technical Architect: James Okafor
+ML Research Lead: Dr. Anika Patel
+
+Phase 1 - Foundation (January - February 2024):
+The team adopted LangGraph as the core orchestration framework, replacing the legacy chain-based system. Redis was introduced as the distributed task queue to handle concurrent document processing. Neo4j was selected as the primary knowledge graph database, replacing the previous PostgreSQL-based entity store.
+
+Phase 2 - Integration (March - April 2024):
+LinguaCore was refactored to use a hybrid RAG architecture. Documents are chunked using a RecursiveTextSplitter and indexed using the all-MiniLM-L6-v2 embedding model. The vector embeddings are stored directly inside the Neo4j vector index to minimize latency.
+
+The SentinelAI team, led by Rohan Mehta, integrated the new Atlas reasoning layer, resulting in a 34% reduction in false-positive fraud alerts.
+
+Phase 3 - Scale (May - June 2024):
+The infrastructure team, working closely with the Microsoft Azure team, plans to deploy the Atlas stack on AKS (Azure Kubernetes Service). The target is to handle 10,000 concurrent document processing requests per minute.
+
+Key technical risks identified by James Okafor:
+1. Neo4j schema drift during rapid ingestion.
+2. Groq API rate limits during peak query loads.
+3. Celery worker memory leaks during long-running tasks.
+
+The project has a total budget of $4.2 million approved by the board.
