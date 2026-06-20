@@ -4,16 +4,6 @@
 
 ---
 
-## Live Demo
-
-```
-http://localhost:3000
-```
-
-Upload any PDF, TXT, or DOCX → watch the AI agent plan, retrieve, critique, and synthesize answers in real time.
-
----
-
 ## Architecture Overview
 
 ```
